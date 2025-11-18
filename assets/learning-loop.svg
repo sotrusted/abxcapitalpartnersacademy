@@ -1,0 +1,25 @@
+<svg width="360" height="260" viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Learning loop illustration</title>
+  <desc id="desc">A loop labeled observe, model, test, reflect.</desc>
+  <defs>
+    <linearGradient id="loop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4C343"/>
+      <stop offset="1" stop-color="#F8D977"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="332" height="232" rx="28" fill="#FFF9E5" stroke="#F2D29A"/>
+  <path d="M180 72c48 0 88 34 88 76s-40 76-88 76-88-34-88-76 40-76 88-76z" fill="none" stroke="url(#loop)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="5 6"/>
+  <circle cx="180" cy="148" r="48" fill="#FFFFFF" stroke="#F0D4A0"/>
+  <circle cx="180" cy="148" r="6" fill="#F3C950"/>
+
+  <text x="180" y="38" text-anchor="middle" font-family="Inter, system-ui" font-size="10" fill="#A47D16">OBSERVE</text>
+  <text x="302" y="140" text-anchor="middle" font-family="Inter, system-ui" font-size="10" fill="#A47D16">MODEL</text>
+  <text x="180" y="244" text-anchor="middle" font-family="Inter, system-ui" font-size="10" fill="#A47D16">TEST</text>
+  <text x="58" y="140" text-anchor="middle" font-family="Inter, system-ui" font-size="10" fill="#A47D16">REFLECT</text>
+
+  <path d="M180 46l6 10h-12z" fill="#F3C950"/>
+  <path d="M304 148l-10 6v-12z" fill="#F3C950"/>
+  <path d="M180 236l-6-10h12z" fill="#F3C950"/>
+  <path d="M56 148l10-6v12z" fill="#F3C950"/>
+</svg>
+

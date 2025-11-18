@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">ABX Capital Partners Academy Logo</title>
+  <desc id="desc">Geometric sun and steps suggesting learning and markets.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4C343"/>
+      <stop offset="1" stop-color="#F7D979"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#FFF8E6" stroke="#F2D19C" stroke-width="1.5"/>
+  <circle cx="22" cy="22" r="9" fill="url(#g)"/>
+  <path d="M18 42h8v8h-8z" fill="#FBE1A0"/>
+  <path d="M28 36h8v14h-8z" fill="#F7D16E"/>
+  <path d="M38 30h8v20h-8z" fill="#F0BE4C"/>
+  <path d="M16 48h32" stroke="#E1B15A" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+

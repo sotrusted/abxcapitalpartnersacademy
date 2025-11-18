@@ -1,0 +1,19 @@
+<svg width="360" height="260" viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Mentorship pathway illustration</title>
+  <desc id="desc">A path with milestones representing guidance and growth.</desc>
+  <rect x="14" y="14" width="332" height="232" rx="28" fill="#FFF9E5" stroke="#F2D29A"/>
+  <path d="M60 210c40-80 80-120 140-120 30 0 60 12 100 40" fill="none" stroke="#F4C343" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/>
+
+  <circle cx="60" cy="210" r="9" fill="#FFFFFF" stroke="#F0D4A0"/>
+  <circle cx="120" cy="150" r="9" fill="#FFE5A6"/>
+  <circle cx="190" cy="120" r="10" fill="#F4C343"/>
+  <circle cx="260" cy="130" r="9" fill="#FFE5A6"/>
+  <circle cx="320" cy="150" r="9" fill="#FFFFFF" stroke="#F0D4A0"/>
+
+  <text x="48" y="228" font-family="Inter, system-ui" font-size="9" fill="#A47D16">START</text>
+  <text x="108" y="138" font-family="Inter, system-ui" font-size="9" fill="#A47D16">READ</text>
+  <text x="176" y="108" font-family="Inter, system-ui" font-size="9" fill="#A47D16">BUILD</text>
+  <text x="246" y="118" font-family="Inter, system-ui" font-size="9" fill="#A47D16">REFINE</text>
+  <text x="302" y="138" font-family="Inter, system-ui" font-size="9" fill="#A47D16">SHARE</text>
+</svg>
+

@@ -1,0 +1,26 @@
+<svg width="360" height="260" viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Research network illustration</title>
+  <desc id="desc">Nodes and edges representing research themes.</desc>
+  <rect x="14" y="14" width="332" height="232" rx="28" fill="#FFF9E5" stroke="#F2D29A"/>
+  <g stroke="#F0D4A0" stroke-width="1.6" stroke-linecap="round">
+    <line x1="90" y1="90" x2="180" y2="70"/>
+    <line x1="180" y1="70" x2="260" y2="100"/>
+    <line x1="90" y1="90" x2="110" y2="160"/>
+    <line x1="110" y1="160" x2="190" y2="190"/>
+    <line x1="260" y1="100" x2="230" y2="170"/>
+    <line x1="230" y1="170" x2="190" y2="190"/>
+  </g>
+  <circle cx="90" cy="90" r="10" fill="#FFFFFF" stroke="#F0D4A0"/>
+  <circle cx="180" cy="70" r="11" fill="#F4C343"/>
+  <circle cx="260" cy="100" r="10" fill="#FFFFFF" stroke="#F0D4A0"/>
+  <circle cx="110" cy="160" r="9" fill="#FFFFFF" stroke="#F0D4A0"/>
+  <circle cx="230" cy="170" r="9" fill="#FFFFFF" stroke="#F0D4A0"/>
+  <circle cx="190" cy="190" r="11" fill="#FFE5A6"/>
+
+  <text x="80" y="76" font-family="Inter, system-ui" font-size="9" fill="#A47D16">DATA</text>
+  <text x="166" y="57" font-family="Inter, system-ui" font-size="9" fill="#A47D16">MODEL</text>
+  <text x="246" y="88" font-family="Inter, system-ui" font-size="9" fill="#A47D16">TOOLS</text>
+  <text x="96" y="178" font-family="Inter, system-ui" font-size="9" fill="#A47D16">MICRO</text>
+  <text x="216" y="188" font-family="Inter, system-ui" font-size="9" fill="#A47D16">RISK</text>
+</svg>
+
